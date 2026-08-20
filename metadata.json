@@ -1,0 +1,6 @@
+{
+  "name": "College Library Management System",
+  "description": "Comprehensive college library portal with catalog search, real-time availability, secure book borrowing with unique token codes, due-date tracking, automated email reminder simulator, and return management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
